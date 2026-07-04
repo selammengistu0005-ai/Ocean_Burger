@@ -1,5 +1,5 @@
 /* ==========================================================================
-   --- STYLE ARCHITECTURE: OCEAN BURGER PREMIUM ---
+   --- STYLE ARCHITECTURE: OCEAN BURGER PREMIUM (PATCHED V2) ---
    ========================================================================== */
 
 /* --- DESIGN SYSTEM TOKENS --- */
@@ -39,13 +39,18 @@ html {
     font-size: 16px;
 }
 
+/* Global viewport boundary protections to avoid horizontal scrolling completely */
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
 body {
     font-family: var(--font-sans);
     background-color: var(--color-white);
     color: var(--color-dark);
     line-height: 1.65;
     -webkit-font-smoothing: antialiased;
-    overflow-x: hidden;
 }
 
 img {
@@ -451,9 +456,10 @@ input, select, textarea, button {
     border-color: var(--color-primary);
 }
 
+/* PATCHED FIX: Adjusted minmax allocation limit from 350px down to 280px to stop breaking small screens */
 .menu-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
     gap: 2.5rem;
 }
 
@@ -656,12 +662,13 @@ input, select, textarea, button {
 }
 
 /* Lightbox Modal Structure */
+/* PATCHED FIX: Adjusted structural width limit rule from 100vw to 100% to eliminate mobile overflow leaks */
 .lightbox-modal {
     position: fixed;
     top: 0;
     left: 0;
-    width: 100vw;
-    height: 100vh;
+    width: 100%;
+    height: 100%;
     background-color: rgba(11, 21, 23, 0.98);
     z-index: 2000;
     display: flex;
@@ -883,6 +890,7 @@ textarea.form-control {
     width: 100%;
     height: 100%;
     border: 0;
+    max-width: 100%;
 }
 
 /* --- LUXURIOUS FOOTER --- */
@@ -923,7 +931,8 @@ textarea.form-control {
     font-weight: 500;
 }
 
-.footer-links-list display, .footer-hours-list {
+/* PATCHED FIX: Extracted syntax selector text typo "display" out completely to link styles properly */
+.footer-links-list, .footer-hours-list {
     display: flex;
     flex-direction: column;
     gap: 0.85rem;
@@ -1038,14 +1047,39 @@ textarea.form-control {
     .nav-links.active { left: 0; }
     .menu-toggle { display: flex; }
     
-    .hero { text-align: center; justify-content: center; padding-top: 80px; }
+    /* PATCHED FIX: Constrained heavy side padding variables down to 1.5rem for mobile viewports */
+    .hero { 
+        text-align: center; 
+        justify-content: center; 
+        padding-top: 80px; 
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+    }
     .hero-content { max-width: 100%; display: flex; flex-direction: column; align-items: center; }
-    .hero-actions { justify-content: center; }
+    
+    /* PATCHED FIX: Up-leveled action links structure to stack early, preventing side overlap glitches */
+    .hero-actions { 
+        justify-content: center; 
+        flex-direction: column;
+        width: 100%;
+        max-width: 320px;
+        gap: 1rem;
+    }
+    .hero-actions .btn {
+        width: 100%;
+    }
+    
     .hero-burger-floating { display: none; } /* Drop asset on small screens for structural clarity */
     
     .about-grid, .signature-grid, .experience-grid, .contact-grid { grid-template-columns: 1fr; }
     .about-image-wrapper, .signature-image-side { order: -1; }
     .experience-images-layout { max-width: 550px; margin: 0 auto; }
+    
+    /* PATCHED FIX: Moved absolute position coordinates so special badges sit inside screen edges */
+    .badge-premium {
+        top: 10px;
+        left: 10px;
+    }
     
     .gallery-grid { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 200px; }
     .gallery-item.wide { grid-column: auto; }
@@ -1060,11 +1094,13 @@ textarea.form-control {
 @media (max-width: 600px) {
     .container { padding-left: 1.25rem; padding-right: 1.25rem; }
     .hero-title { font-size: 2.5rem; }
-    .hero-actions { flex-direction: column; width: 100%; gap: 1rem; }
-    .hero-actions .btn { width: 100%; }
     .about-features-list, .signature-details-grid, .experience-occasions-grid { grid-template-columns: 1fr; }
     .gallery-grid { grid-template-columns: 1fr; }
     .features-grid { grid-template-columns: 1fr; }
+    
+    /* PATCHED FIX: Eased white margins to 1.25rem to leave comfortable room for text values in inputs */
+    .reservation-box { padding: 1.25rem; }
+    
     .footer-top-grid { grid-template-columns: 1fr; }
     .footer-bottom { flex-direction: column; gap: 1.5rem; text-align: center; }
     .footer-legal-links { flex-direction: column; gap: 0.75rem; }
