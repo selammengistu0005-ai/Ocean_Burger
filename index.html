@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ocean Burger | Premium Handcrafted Burgers & Dining</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons for Luxury Features and Socials -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- External CSS Link -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- --- NAVIGATION BAR --- -->
+    <nav class="navbar">
+        <a href="#" class="logo">OCEAN BURGER</a>
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#reservation">Reservations</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="menu-toggle" id="mobile-menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- --- HERO SECTION --- -->
+    <header class="hero">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1200&q=80" alt="Ocean Burger outdoor environment peaceful settings">
+        </div>
+        <div class="hero-content">
+            <span class="hero-subtitle">A Premium Culinary Escape</span>
+            <h1 class="hero-title">Welcome to <span>Ocean Burger</span></h1>
+            <p class="hero-description">Where every burger is crafted to perfection in a peaceful setting made for unforgettable moments.</p>
+            <div class="hero-actions">
+                <a href="#menu" class="btn btn-white">Explore Our Menu</a>
+                <a href="#reservation" class="btn btn-secondary" style="color: var(--color-white); border-color: var(--color-white);">Reserve a Table</a>
+            </div>
+        </div>
+        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80" alt="Ocean Burger signature masterpiece hamburger" class="hero-burger-floating">
+    </header>
+
+    <!-- --- ABOUT SECTION --- -->
+    <section class="section-padding container about" id="about">
+        <div class="about-grid">
+            <div class="about-text-content fade-in-element">
+                <span class="section-subtitle">Our Heritage</span>
+                <h2 class="section-title" style="margin-bottom: 2rem;">Gourmet Perfection Meets True Serenity</h2>
+                <p class="about-highlight">We believe magnificent food deserves an equally magnificent state of mind.</p>
+                <p class="about-body">Ocean Burger transforms standard dining into an upscale experience. Hidden within a quiet, lush sanctuary surrounded by mature trees, our restaurant offers a premium respite from the modern rush. Perfect for romantic dates, foundational family gatherings, or high-end weekend relaxation.</p>
+                <div class="about-features-list">
+                    <div class="about-feature-item"><i class="fa-solid fa-leaf"></i> Premium Ingredients</div>
+                    <div class="about-feature-item"><i class="fa-solid fa-tree"></i> Shaded Natural Seating</div>
+                    <div class="about-feature-item"><i class="fa-solid fa-utensils"></i> Handcrafted Profiles</div>
+                    <div class="about-feature-item"><i class="fa-solid fa-heart"></i> Elegant Atmosphere</div>
+                </div>
+            </div>
+            <div class="about-image-wrapper fade-in-element">
+                <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=80" alt="Ocean Burger luxurious architectural design and interior seating">
+            </div>
+        </div>
+    </section>
+
+    <!-- --- SIGNATURE BURGER SECTION --- -->
+    <section class="section-padding signature-section">
+        <div class="container signature-grid">
+            <div class="signature-image-side fade-in-element">
+                <span class="badge-premium">Chef's Special</span>
+                <img src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=800&q=80" alt="The Ocean Masterpiece Premium Burger Stack">
+            </div>
+            <div class="signature-content fade-in-element">
+                <span class="section-subtitle" style="color: var(--color-gray-text);">Featured Masterpiece</span>
+                <h2 class="section-title">The Ocean Signature</h2>
+                <p class="signature-description">Our legendary signature build defined by custom house-ground aged prime beef, layered precision of molten imported sharp cheddar, crisp organic garden greens, and our closely guarded, secret artisan sauce spread over toasted brioche.</p>
+                
+                <div class="signature-details-grid">
+                    <div>
+                        <h4 class="sig-detail-title">100% Prime Beef</h4>
+                        <p class="sig-detail-desc">Freshly ground daily from premium cuts, never frozen.</p>
+                    </div>
+                    <div>
+                        <h4 class="sig-detail-title">Artisan Brioche</h4>
+                        <p class="sig-detail-desc">Baked locally each morning with pure cream butter.</p>
+                    </div>
+                    <div>
+                        <h4 class="sig-detail-title">House Secret Sauce</h4>
+                        <p class="sig-detail-desc">A complex, barrel-aged blend of savory and delicate sweet tones.</p>
+                    </div>
+                    <div>
+                        <h4 class="sig-detail-title">Organic Sourcing</h4>
+                        <p class="sig-detail-desc">Handpicked heirloom greens delivered directly from nearby gardens.</p>
+                    </div>
+                </div>
+                <a href="#reservation" class="btn btn-white">Order Experience Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- MENU SECTION --- -->
+    <section class="section-padding container" id="menu">
+        <div class="section-title-wrapper">
+            <span class="section-subtitle">Curated Collection</span>
+            <h2 class="section-title">Explore Our Culinary Menu</h2>
+        </div>
+
+        <div class="menu-tabs">
+            <button class="menu-tab-btn active" data-category="all">All Items</button>
+            <button class="menu-tab-btn" data-category="burgers">Signature Burgers</button>
+            <button class="menu-tab-btn" data-category="sides">Sides & Accompaniments</button>
+            <button class="menu-tab-btn" data-category="drinks">Beverages & Shakes</button>
+        </div>
+
+        <div class="menu-grid">
+            <!-- Item 1 -->
+            <div class="menu-card fade-in-element" data-type="burgers">
+                <div class="menu-card-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=500&q=80" alt="Ocean Classic Burger">
+                </div>
+                <div class="menu-card-content">
+                    <div class="menu-card-header">
+                        <h3 class="menu-card-title">Ocean Classic</h3>
+                        <span class="menu-card-price">$16.00</span>
+                    </div>
+                    <p class="menu-card-desc">Prime cut single beef patty, vine tomatoes, crisp lettuce, house pickles, signature sauce.</p>
+                    <div class="menu-card-footer">
+                        <span class="menu-card-tag">Signature</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="menu-card fade-in-element" data-type="burgers">
+                <div class="menu-card-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=500&q=80" alt="Double Truffle Burger">
+                </div>
+                <div class="menu-card-content">
+                    <div class="menu-card-header">
+                        <h3 class="menu-card-title">Double Truffle</h3>
+                        <span class="menu-card-price">$22.00</span>
+                    </div>
+                    <p class="menu-card-desc">Two smash patties, custom white truffle aioli, melted swiss cheese, wild field mushrooms.</p>
+                    <div class="menu-card-footer">
+                        <span class="menu-card-tag">Luxury Choice</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="menu-card fade-in-element" data-type="burgers">
+                <div class="menu-card-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1625813506062-0aeb1d7a094b?auto=format&fit=crop&w=500&q=80" alt="Crispy Greenhouse Chicken Burger">
+                </div>
+                <div class="menu-card-content">
+                    <div class="menu-card-header">
+                        <h3 class="menu-card-title">Crispy Greenhouse</h3>
+                        <span class="menu-card-price">$18.00</span>
+                    </div>
+                    <p class="menu-card-desc">Buttermilk fried chicken breast, local cabbage slaw, spicy honey glaze, artisan brioche.</p>
+                    <div class="menu-card-footer">
+                        <span class="menu-card-tag">Chicken</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="menu-card fade-in-element" data-type="sides">
+                <div class="menu-card-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1576107232684-1279f390859f?auto=format&fit=crop&w=500&q=80" alt="Truffle Parmesan Fries">
+                </div>
+                <div class="menu-card-content">
+                    <div class="menu-card-header">
+                        <h3 class="menu-card-title">Truffle Herbs Fries</h3>
+                        <span class="menu-card-price">$8.50</span>
+                    </div>
+                    <p class="menu-card-desc">Hand-cut golden skin potatoes tossed elegantly in real black truffle oil and sea salt flakes.</p>
+                    <div class="menu-card-footer">
+                        <span class="menu-card-tag">Accompaniment</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 5 -->
+            <div class="menu-card fade-in-element" data-type="sides">
+                <div class="menu-card-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1639024471283-267a3fc7752f?auto=format&fit=crop&w=500&q=80" alt="Crispy Onion Rings">
+                </div>
+                <div class="menu-card-content">
+                    <div class="menu-card-header">
+                        <h3 class="menu-card-title">Gourmet Onion Rings</h3>
+                        <span class="menu-card-price">$7.00</span>
+                    </div>
+                    <p class="menu-card-desc">Thick-cut sweet white onions dipped heavily in dynamic panko craft-beer batter mix.</p>
+                    <div class="menu-card-footer">
+                        <span class="menu-card-tag">Classic Side</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 6 -->
+            <div class="menu-card fade-in-element" data-type="drinks">
+                <div class="menu-card-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=500&q=80" alt="Premium Bourbon Vanilla Milkshake">
+                </div>
+                <div class="menu-card-content">
+                    <div class="menu-card-header">
+                        <h3 class="menu-card-title">Bourbon Vanilla Shake</h3>
+                        <span class="menu-card-price">$9.00</span>
+                    </div>
+                    <p class="menu-card-desc">Dense organic ice cream churned slowly with premium Madagascar vanilla beans, fresh cream.</p>
+                    <div class="menu-card-footer">
+                        <span class="menu-card-tag">Sweet Finish</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- DINING EXPERIENCE SECTION --- -->
+    <section class="section-padding experience" id="experience">
+        <div class="container experience-grid">
+            <div class="experience-images-layout fade-in-element">
+                <div class="exp-img-box tall">
+                    <img src="https://images.unsplash.com/photo-1533777857889-4be7c70b33f7?auto=format&fit=crop&w=600&q=80" alt="Lush surrounding trees dining area outside">
+                </div>
+                <div class="exp-img-box">
+                    <img src="https://images.unsplash.com/photo-1467453278283-6a714f588433?auto=format&fit=crop&w=600&q=80" alt="Couples dining premium evening setting">
+                </div>
+                <div class="exp-img-box">
+                    <img src="https://images.unsplash.com/photo-1543007630-9710e4a00a20?auto=format&fit=crop&w=600&q=80" alt="Sophisticated tabletop settings details">
+                </div>
+            </div>
+            <div class="experience-content fade-in-element">
+                <span class="section-subtitle">Immersive Scenery</span>
+                <h2 class="section-title" style="margin-bottom: 2rem;">A Peaceful Oasis Tailored for Connections</h2>
+                <p class="experience-desc">Ocean Burger is purposefully built within nature. Our outdoor layouts present carefully positioned romantic configurations, expansive comfortable family clusters, and softly illuminated areas that seamlessly shift from sunlight shade to evening candlelight glow under high, beautiful tree leaves.</p>
+                
+                <div class="experience-occasions-grid">
+                    <div class="occasion-item">
+                        <h4 class="occasion-title">Romantic Dates</h4>
+                        <p class="occasion-desc">Quiet candlelit corners designed for intimate, distraction-free evening conversation.</p>
+                    </div>
+                    <div class="occasion-item">
+                        <h4 class="occasion-title">Family Dinners</h4>
+                        <p class="occasion-desc">Generous table configurations giving families spatial freedom to dine comfortably.</p>
+                    </div>
+                    <div class="occasion-item">
+                        <h4 class="occasion-title">Relaxing Evenings</h4>
+                        <p class="occasion-desc">Decompress after hectic workweeks within the absolute calm of soothing forest scenery.</p>
+                    </div>
+                    <div class="occasion-item">
+                        <h4 class="occasion-title">Friendly Gatherings</h4>
+                        <p class="occasion-desc">Toast premium artisan beverages inside an elegantly upscaled garden setting.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- GALLERY SECTION --- -->
+    <section class="section-padding container" id="gallery">
+        <div class="section-title-wrapper">
+            <span class="section-subtitle">Visual Story</span>
+            <h2 class="section-title">Capturing Our Moments</h2>
+        </div>
+
+        <div class="gallery-grid">
+            <div class="gallery-item tall fade-in-element">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=80" alt="Signature Burger Close-up">
+                <div class="gallery-overlay"><i class="fa-solid fa-expand"></i></div>
+            </div>
+            <div class="gallery-item wide fade-in-element">
+                <img src="https://images.unsplash.com/photo-1533777857889-4be7c70b33f7?auto=format&fit=crop&w=800&q=80" alt="Outdoor Tree Filled Garden Seating Area">
+                <div class="gallery-overlay"><i class="fa-solid fa-expand"></i></div>
+            </div>
+            <div class="gallery-item fade-in-element">
+                <img src="https://images.unsplash.com/photo-1576107232684-1279f390859f?auto=format&fit=crop&w=600&q=80" alt="Truffle Fries Spread">
+                <div class="gallery-overlay"><i class="fa-solid fa-expand"></i></div>
+            </div>
+            <div class="gallery-item fade-in-element">
+                <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=600&q=80" alt="Upscale Restaurant Interior Ambience">
+                <div class="gallery-overlay"><i class="fa-solid fa-expand"></i></div>
+            </div>
+            <div class="gallery-item wide fade-in-element">
+                <img src="https://images.unsplash.com/photo-1543007630-9710e4a00a20?auto=format&fit=crop&w=800&q=80" alt="Night Table Setup Details">
+                <div class="gallery-overlay"><i class="fa-solid fa-expand"></i></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- NATIVE LIGHTBOX MODAL --- -->
+    <div class="lightbox-modal" id="lightboxModal">
+        <div class="lightbox-content-box">
+            <span class="lightbox-close" id="lightboxClose">&times;</span>
+            <img src="" alt="Enlarged Visual View" class="lightbox-img" id="lightboxTargetImage">
+        </div>
+    </div>
+
+    <!-- --- WHY CHOOSE OCEAN BURGER --- -->
+    <section class="section-padding why-choose">
+        <div class="container">
+            <div class="section-title-wrapper">
+                <span class="section-subtitle" style="color: var(--color-gray-text);">Premium Standards</span>
+                <h2 class="section-title">The Excellence Blueprint</h2>
+            </div>
+
+            <div class="features-grid">
+                <!-- Feature 1 -->
+                <div class="feature-card fade-in-element">
+                    <div class="feature-icon-wrapper"><i class="fa-solid fa-burger"></i></div>
+                    <h3 class="feature-title">Elite Recipe Builds</h3>
+                    <p class="feature-desc">Perfected culinary frameworks balancing texture, profile depth, and execution weight.</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="feature-card fade-in-element">
+                    <div class="feature-icon-wrapper"><i class="fa-solid fa-seedling"></i></div>
+                    <h3 class="feature-title">Daily Fresh Procurement</h3>
+                    <p class="feature-desc">Absolutely zero industrial preservation tactics. Honest farm-to-plate operational supply chains.</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="feature-card fade-in-element">
+                    <div class="feature-icon-wrapper"><i class="fa-solid fa-tree"></i></div>
+                    <h3 class="feature-title">Natural Sanctuary</h3>
+                    <p class="feature-desc">Shielded completely by historic local trees ensuring clean air, rich shade, and low sound footprints.</p>
+                </div>
+                <!-- Feature 4 -->
+                <div class="feature-card fade-in-element">
+                    <div class="feature-icon-wrapper"><i class="fa-solid fa-bolt"></i></div>
+                    <h3 class="feature-title">Flawless Hospitality</h3>
+                    <p class="feature-desc">Rapid preparation delivery matrices managed by polite, highly attentive hospitality staff.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- RESERVATION SECTION --- -->
+    <section class="section-padding container" id="reservation">
+        <div class="section-title-wrapper">
+            <span class="section-subtitle">Secure Table Placement</span>
+            <h2 class="section-title">Online Reservation Form</h2>
+        </div>
+
+        <div class="reservation-box fade-in-element">
+            <form class="reservation-form" id="resForm">
+                <div class="form-group">
+                    <label for="resName">Full Name</label>
+                    <input type="text" id="resName" class="form-control" placeholder="E.g., Alexander Wright" required>
+                </div>
+                <div class="form-group">
+                    <label for="resEmail">Email Address</label>
+                    <input type="email" id="resEmail" class="form-control" placeholder="E.g., alex@luxury.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="resDate">Select Date</label>
+                    <input type="date" id="resDate" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label for="resTime">Select Time Slot</label>
+                    <select id="resTime" class="form-control" required>
+                        <option value="" disabled selected>Choose Preferable Hour</option>
+                        <option value="12:00 PM">12:00 PM (Lunch Opening)</option>
+                        <option value="2:00 PM">2:00 PM (Midday Dining)</option>
+                        <option value="5:00 PM">5:00 PM (Early Twilight Dinner)</option>
+                        <option value="7:00 PM">7:00 PM (Peak Dinner Hour)</option>
+                        <option value="9:00 PM">9:00 PM (Late Night Sitting)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="resGuests">Number of Guests</label>
+                    <select id="resGuests" class="form-control" required>
+                        <option value="2 Guests">2 Diners (Standard Couple Table)</option>
+                        <option value="4 Guests">4 Diners (Family Structure)</option>
+                        <option value="6 Guests">6 Diners (Celebration Arrangement)</option>
+                        <option value="8+ Guests">8+ Diners (Custom Lounge Booking)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="resOccasion">Special Occasion</label>
+                    <select id="resOccasion" class="form-control">
+                        <option value="None" selected>Regular Upscale Dining</option>
+                        <option value="Anniversary">Romantic Anniversary Celebration</option>
+                        <option value="Birthday">Birthday Gathering</option>
+                        <option value="Corporate">Premium Executive Meeting</option>
+                    </select>
+                </div>
+                <div class="form-group form-full-width">
+                    <label for="resNotes">Unique Event Requests / Dietary Preferences</label>
+                    <textarea id="resNotes" class="form-control" placeholder="Specify any dietary nuances, allergen considerations, or garden table requests..."></textarea>
+                </div>
+                <div class="reservation-submit-wrapper">
+                    <button type="submit" class="btn btn-primary">Book Luxury Seating</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- --- CONTACT SECTION --- -->
+    <section class="section-padding contact" id="contact">
+        <div class="container contact-grid">
+            <div class="contact-details-panel fade-in-element">
+                <div>
+                    <span class="section-subtitle" style="text-align: left;">Direct Access Lines</span>
+                    <h2 class="section-title" style="margin-bottom: 1rem;">Connect with Us</h2>
+                    <p style="color: var(--color-gray-text); font-size: 0.9rem;">Reach out directly for specialized event rentals, tailored menu catering configurations, or location clarification details.</p>
+                </div>
+
+                <div class="contact-info-block">
+                    <div class="contact-icon-box"><i class="fa-solid fa-location-dot"></i></div>
+                    <div class="contact-info-text">
+                        <h4>Our Location</h4>
+                        <p>448 Canopy Forest Drive, Botanical Sanctuary Dist.</p>
+                    </div>
+                </div>
+
+                <div class="contact-info-block">
+                    <div class="contact-icon-box"><i class="fa-solid fa-phone"></i></div>
+                    <div class="contact-info-text">
+                        <h4>Telephone Booking Desk</h4>
+                        <p>+1 (555) 839-2001 (Mon - Sun, 10 AM - 10 PM)</p>
+                    </div>
+                </div>
+
+                <div class="contact-info-block">
+                    <div class="contact-icon-box"><i class="fa-solid fa-envelope"></i></div>
+                    <div class="contact-info-text">
+                        <h4>Electronic Mailing Box</h4>
+                        <p>concierge@oceanburgerpremium.com</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Map Panel -->
+            <div class="map-placeholder fade-in-element">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.617540608985!2d-73.98731968459392!3d40.74844047932828!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9b3117469%3A0xd134e199a405a163!2sEmpire%20State%20Building!5e0!3m2!1sen!2sus!4v1650000000000!5m2!1sen!2sus" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- LUXURIOUS FOOTER --- -->
+    <footer class="footer">
+        <div class="container footer-top-grid">
+            <!-- Brand Info Column -->
+            <div class="footer-brand">
+                <a href="#" class="logo">OCEAN BURGER</a>
+                <p>Architecting fine dining burger builds enveloped completely within the calming beauty of mature natural trees and tranquil garden infrastructure layouts.</p>
+            </div>
+
+            <!-- Navigation Links Column -->
+            <div>
+                <h4 class="footer-title">Navigation</h4>
+                <ul class="footer-links-list">
+                    <li><a href="#">Home Base</a></li>
+                    <li><a href="#menu">Menu Book</a></li>
+                    <li><a href="#about">Heritage Info</a></li>
+                    <li><a href="#gallery">Visual Records</a></li>
+                    <li><a href="#reservation">Table Booking</a></li>
+                </ul>
+            </div>
+
+            <!-- Opening Hours Column -->
+            <div>
+                <h4 class="footer-title">Operating Hours</h4>
+                <ul class="footer-hours-list">
+                    <li><span>Monday - Friday</span> <span>11 AM - 10 PM</span></li>
+                    <li><span>Saturday</span> <span>10 AM - 11 PM</span></li>
+                    <li><span>Sunday Special</span> <span>10 AM - 9 PM</span></li>
+                    <li><span>Holidays</span> <span>Closed Routine</span></li>
+                </ul>
+            </div>
+
+            <!-- Footer Blog Column + Clickable Placeholder Social Icons -->
+            <div>
+                <h4 class="footer-title">From Our Blog</h4>
+                <p class="footer-blog-summary">Stay updated with our latest monthly chef profiles, upcoming open-air garden jazz nights, and sourcing logs directly from our organic farms.</p>
+                <div class="footer-social-icons-row">
+                    <a href="#" class="social-icon-btn" aria-label="Visit Instagram Profile" onclick="event.preventDefault();"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-icon-btn" aria-label="Visit TikTok Profile" onclick="event.preventDefault();"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="#" class="social-icon-btn" aria-label="Visit Telegram Channel" onclick="event.preventDefault();"><i class="fa-brands fa-telegram"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <p class="footer-copyright">&copy; 2026 Ocean Burger Premium Ltd. All Rights Strictly Reserved.</p>
+            <div class="footer-legal-links">
+                <a href="#">Privacy Framework</a>
+                <a href="#">Operational Terms</a>
+                <a href="#">Sanitation Sourcing Code</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- External JavaScript Link -->
+    <script src="script.js"></script>
+</body>
+</html>
